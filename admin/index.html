@@ -1,132 +1,60 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gallery K7th - CMS Admin</title>
-  <link rel="stylesheet" href="style.css">
-  <!-- SortableJS for easy drag-and-drop -->
-  <script src="https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js"></script>
-</head>
-<body>
-
-  <header class="admin-header">
-    <div class="header-content">
-      <h1>Gallery K7th - CMS</h1>
-      <button id="save-btn" class="btn btn-primary">Save Changes</button>
-    </div>
-  </header>
-
-  <main class="admin-main">
-    <div class="status-bar" id="status-bar"></div>
-
-    <div class="tabs">
-      <button class="tab-btn active" data-target="hero-tab">HERO (Top Slider)</button>
-      <button class="tab-btn" data-target="interlude-tab">INTERLUDE (Parallax 3)</button>
-      <button class="tab-btn" data-target="curated-tab">CURATED (Middle)</button>
-      <button class="tab-btn" data-target="gallery-tab">IMAGINATIONS (All)</button>
-      <button class="tab-btn" data-target="throwback-tab">THROWBACK</button>
-      <button class="tab-btn" data-target="behind-tab">BEHIND THE FRAME</button>
-    </div>
-
-    <!-- HERO TAB -->
-    <section id="hero-tab" class="tab-content active">
-      <div class="section-header">
-        <h2>Hero Images</h2>
-        <p>Drag to reorder. Maximum 5 images recommended.</p>
-        <button class="btn btn-secondary add-new-btn" data-list="hero">Add New Hero Image</button>
-      </div>
-      <div class="list-container" id="hero-list"></div>
-    </section>
-
-    <!-- INTERLUDE TAB -->
-    <section id="interlude-tab" class="tab-content">
-      <div class="section-header">
-        <h2>Interlude Parallax Images</h2>
-        <p>Middle parallax backgrounds. Keep exactly 3 images (top to bottom).</p>
-        <button class="btn btn-secondary add-new-btn" data-list="interlude">Add New Interlude Image</button>
-      </div>
-      <div class="list-container" id="interlude-list"></div>
-    </section>
-
-    <!-- CURATED TAB -->
-    <section id="curated-tab" class="tab-content">
-      <div class="section-header">
-        <h2>Curated Images</h2>
-        <p>Drag to reorder. Exactly 10 images recommended.</p>
-        <button class="btn btn-secondary add-new-btn" data-list="curated">Add New Curated Image</button>
-      </div>
-      <div class="list-container" id="curated-list"></div>
-    </section>
-
-    <!-- GALLERY TAB -->
-    <section id="gallery-tab" class="tab-content">
-      <div class="section-header">
-        <h2>Imaginations (Main Gallery)</h2>
-        <p>All images shown in the grid. Drag to reorder.</p>
-        <button class="btn btn-secondary add-new-btn" data-list="gallery">Add New Gallery Image</button>
-      </div>
-      <div class="list-container two-column-list" id="gallery-list"></div>
-    </section>
-
-    <!-- THROWBACK TAB -->
-    <section id="throwback-tab" class="tab-content">
-      <div class="section-header">
-        <h2>Throwback Gallery</h2>
-        <p>Banner-open gallery section. Drag to reorder.</p>
-        <button class="btn btn-secondary add-new-btn" data-list="throwback">Add New Throwback Image</button>
-      </div>
-      <div class="list-container two-column-list" id="throwback-list"></div>
-    </section>
-
-    <section id="behind-tab" class="tab-content">
-      <div class="section-header">
-        <h2>Behind the Frame</h2>
-        <p>Independent collection. Featured + published items are shown on top page (max 3).</p>
-        <button class="btn btn-secondary add-new-btn" data-list="behindTheFrame">Add New Behind Item</button>
-      </div>
-      <div class="list-container" id="behind-list"></div>
-    </section>
-
-  </main>
-
-  <!-- Upload Modal -->
-  <div class="modal" id="upload-modal">
-    <div class="modal-content">
-      <h3>Add New Image</h3>
-      <form id="upload-form">
-        <div class="form-group">
-          <label>Select Image File</label>
-          <div id="drop-zone" class="drop-zone" tabindex="0" role="button" aria-label="Drag and drop image file here">
-            <p>Drag & Drop image here or click to select</p>
-          </div>
-          <input type="file" id="file-input" accept="image/*" required>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>K7TH — Studio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="sortable.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="/" target="_blank" class="logo">K7TH <small>STUDIO</small></a>
+      <span id="state" role="status">読み込み中</span>
+      <button id="history">履歴</button><button id="preview">プレビュー ↗</button
+      ><button id="save" class="gold" disabled>保存</button>
+    </header>
+    <div class="workspace">
+      <nav aria-label="展示セクション"></nav>
+      <main>
+        <div class="row">
+          <h1></h1>
+          <button id="add" class="gold">＋ 画像を追加</button>
         </div>
-        <div class="form-group">
-          <label>Alt Text / Title</label>
-          <input type="text" id="alt-input" placeholder="e.g. K7_250315E" required>
-        </div>
-        <div class="form-group" id="category-group" style="display: none;">
-          <label>Category</label>
-          <select id="category-input">
-            <option value="GRAPHIC">GRAPHIC</option>
-            <option value="LIFE">LIFE</option>
-            <option value="MOMENT">MOMENT</option>
+        <p id="hint"></p>
+        <div class="row tools">
+          <input
+            type="search"
+            id="search"
+            placeholder="作品名・ファイル名で検索"
+            aria-label="作品検索"
+          />
+          <select id="category" aria-label="カテゴリ"></select>
+          <select id="status" aria-label="掲載状態">
+            <option value="">すべての状態</option>
+            <option value="show">掲載中</option>
+            <option value="hide">非掲載</option>
           </select>
+          <span id="total"></span>
         </div>
-        <div class="modal-actions">
-          <button type="button" class="btn btn-text" id="cancel-upload">Cancel</button>
-          <button type="submit" class="btn btn-primary" id="submit-upload">Upload & Add</button>
+        <div id="grid"></div>
+      </main>
+      <aside hidden>
+        <div class="row">
+          <h2>作品を編集</h2>
+          <button id="close" aria-label="編集を閉じる">×</button>
         </div>
-      </form>
+        <div id="editor"></div>
+      </aside>
     </div>
-  </div>
-
-  <!-- Loading Overlay -->
-  <div class="loading-overlay" id="loading">
-    <div class="spinner"></div>
-  </div>
-
-  <script src="app.js"></script>
-</body>
+    <dialog id="modal">
+      <div class="row">
+        <h2 id="heading"></h2>
+        <button id="dismiss" aria-label="閉じる">×</button>
+      </div>
+      <div id="panel"></div>
+    </dialog>
+    <div id="message" role="alert" hidden></div>
+  </body>
 </html>
