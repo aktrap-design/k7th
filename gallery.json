@@ -6,7 +6,8 @@
     },
     {
       "src": "heroes/k7-hero002.jpg",
-      "alt": "MODE"
+      "alt": "MODE",
+      "cover": true
     },
     {
       "src": "images/K7_abandoned.png",
@@ -1022,6 +1023,10 @@
   ],
   "throwback": [
     {
+      "src": "images/K7JK_261217N-a9ad611f.png",
+      "alt": "I'll be waiting"
+    },
+    {
       "src": "images/K7JK_260604N.png",
       "alt": "IN SILENCE"
     },
@@ -1109,15 +1114,18 @@
   "interlude": [
     {
       "src": "images/K7_SKY-HI.png",
-      "alt": "SKYHI"
+      "alt": "SKYHI",
+      "slot": 0
     },
     {
       "src": "images/PR02.png",
-      "alt": "PR02"
+      "alt": "PR02",
+      "slot": 1
     },
     {
       "src": "images/K7pr3.png",
-      "alt": "PR"
+      "alt": "PR",
+      "slot": 2
     }
   ],
   "behindTheFrame": [
@@ -1154,23 +1162,7 @@
       "isFeatured": true,
       "isPublished": true,
       "sortOrder": 2
-    },
-    {
-      "title": "A FIGHT",
-      "image": "images/the_cos.png",
-      "promptPreview": "A central armored figure stands on wide stone steps in a defensive sword stance, facing an armored opponent partially visible in the right foreground.",
-      "fullPrompt": "apply hyper-realistic iPhone 17 Pro front-camera composition behavior blended with authentic early-2000s CCD digital camera tonal rendering while preserving exact facial structure, natural asymmetry, realistic proportions, and believable portrait realism.\n\nSCENE:\nA central armored figure stands on wide stone steps in a defensive sword stance, facing an armored opponent partially visible in the right foreground. The subject’s body is angled slightly forward with both hands gripping a sword, long hair and layered fabric moving outward, while the face is turned toward the opponent with focused eye direction.\n\nCAMERA / PHOTOGRAPHY LOGIC:\nThe camera is positioned at a medium full-body distance with a slightly low, dynamic angle and strong diagonal action framing. The foreground opponent is cropped close and partially blurred, creating depth, while the main subject remains sharp with natural handheld framing and compact-camera realism.\n\nUse realistic photography style:\nshot on an old CCD digital camera, early-2000s digicam sensor aesthetic, weak dynamic range, mild highlight clipping, soft electronic sharpening, subtle digital grain, unstable auto white balance behavior, compressed tonal separation, slightly washed but natural colors, faint cyan contamination in shaded areas, realistic compact-camera rendering.\n\nMAIN SUBJECT / SKIN DETAILS:\nThe subject has a balanced facial structure with natural asymmetry, realistic proportions, soft skin texture, subtle pores, gentle tonal variation, and restrained daylight reflectivity across the cheeks and forehead. The eyes are clearly visible and intent, with natural under-eye depth, a softly defined nose bridge, and muted natural lip texture.\n\nEXPRESSION / MOOD:\nThe expression is concentrated and controlled, with a steady gaze toward the opponent and a quiet sense of tension. The posture, crossed swords, and flying sparks create a visually active but restrained combat atmosphere.\n\nMAKEUP:\nMinimal visible makeup with a natural skin finish, softly defined eyes, neutral eyelids, and a muted natural lip tone. No heavy cosmetic styling or artificial smoothing.\n\nHAIRSTYLE:\nLong dark hair flows outward from the movement, with loose strands crossing around the face and shoulders. A delicate headpiece rests along the hairline, catching small highlights while the wind-swept strands add motion.\n\nOUTFIT:\nThe subject wears polished silver armor with shoulder plates, a fitted breastplate, metal gauntlets, gloves, and tall reflective armored boots. Layered black and cream fabric panels with embroidered patterns, translucent lace-like sleeves, tassel trim, and flowing skirt sections move dramatically across the stone steps.\n\nBACKGROUND / ENVIRONMENT:\nThe background shows stone stairways, carved columns, and a dark architectural entrance with decorative hanging banners. The setting has layered depth, with weathered stone textures, recessed shadows, and the opponent’s reflective armor occupying the near foreground.\n\nLIGHTING:\nNatural daylight strikes from the upper side, creating bright metallic highlights on armor, soft illumination on the face, and mild bloom on sparks and reflective sword edges. Shadows are moderately dense around the stone architecture, with slight CCD-style clipping on polished metal and no cinematic grading or stylized color manipulation.\n\nCOMPOSITION:\nThe composition is dynamic and diagonal, with the main subject centered-left and the opponent cropped tightly on the right foreground. The crossed swords, flowing skirt, stair lines, and sparks guide the eye toward the subject’s face and armor, creating layered depth and natural handheld action framing.",
-      "notes": "",
-      "tags": [
-        "Digital cos-play",
-        "AI-Images",
-        "concept"
-      ],
-      "linkedWork": "",
-      "visibilityLevel": "public",
-      "isFeatured": true,
-      "isPublished": true,
-      "sortOrder": 3
     }
-  ]
+  ],
+  "studioVersion": 1
 }
