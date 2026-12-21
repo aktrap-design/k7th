@@ -1,13 +1,18 @@
 {
   "hero": [
     {
+      "src": "images/K7_261209manicstar-7b493808.png",
+      "alt": "Manic star",
+      "isPublished": true,
+      "cover": true
+    },
+    {
       "src": "heroes/k7-hero001.jpg",
       "alt": "SPRING"
     },
     {
       "src": "heroes/k7-hero002.jpg",
-      "alt": "MODE",
-      "cover": true
+      "alt": "MODE"
     },
     {
       "src": "images/K7_abandoned.png",
@@ -32,6 +37,86 @@
     "MOMENT"
   ],
   "gallery": [
+    {
+      "src": "images/K7_261220M-d810f940.png",
+      "alt": "J",
+      "category": "LIFE"
+    },
+    {
+      "src": "images/K7_261219NM-c7875288.png",
+      "alt": "TIME",
+      "category": "LIFE"
+    },
+    {
+      "src": "images/K7_261216A1-2ddedded.png",
+      "alt": "K7_261216A1",
+      "category": "MOMENT"
+    },
+    {
+      "src": "images/K7_261207N-e0e3397f.png",
+      "alt": "GOOOOOD",
+      "category": "MOMENT"
+    },
+    {
+      "src": "images/K7_261209AA3-c6709a25.png",
+      "alt": "WATCH!",
+      "category": "MOMENT"
+    },
+    {
+      "src": "images/K7_261102M-861cfc8c.png",
+      "alt": "K7_261102M",
+      "category": "MOMENT"
+    },
+    {
+      "src": "images/K7_261106M-5a90c60b.png",
+      "alt": "K7_261106M",
+      "category": "MOMENT"
+    },
+    {
+      "src": "images/K7_261122A5-685ff38f.png",
+      "alt": "The Fall",
+      "category": "LIFE"
+    },
+    {
+      "src": "images/K7_261120Ma-6315271f.png",
+      "alt": "K7_261120Ma",
+      "category": "MOMENT"
+    },
+    {
+      "src": "images/K7_261201A-56a3134b.png",
+      "alt": "Autumn",
+      "category": "LIFE"
+    },
+    {
+      "src": "images/K7_261108N1-469ec155.png",
+      "alt": "K7_261108N1",
+      "category": "MOMENT"
+    },
+    {
+      "src": "images/K7_261114NM-ace45928.png",
+      "alt": "K7_261114NM",
+      "category": "MOMENT"
+    },
+    {
+      "src": "images/K7_261128A1-3cf1cc03.png",
+      "alt": "Mesmerized",
+      "category": "GRAPHIC"
+    },
+    {
+      "src": "images/K7_261109N3-a4595ddd.png",
+      "alt": "K7_261109N3",
+      "category": "MOMENT"
+    },
+    {
+      "src": "images/K7_261110A2-59c43d00.png",
+      "alt": "K7_261110A2",
+      "category": "LIFE"
+    },
+    {
+      "src": "images/K7_261104A2-e7ee3b00.png",
+      "alt": "K7_261104A2",
+      "category": "LIFE"
+    },
     {
       "src": "images/K7_261031NM2.png",
       "alt": "K7_261031NM2",
@@ -940,6 +1025,10 @@
   ],
   "curated": [
     {
+      "src": "images/K7_261127A-7fdfd11f.png",
+      "alt": "VISIONS"
+    },
+    {
       "src": "images/K7_261031NX0.png",
       "alt": "HELLOWEEN'26"
     },
@@ -1023,6 +1112,10 @@
   ],
   "throwback": [
     {
+      "src": "images/K7JK_261203A-27341051.png",
+      "alt": "TURNING"
+    },
+    {
       "src": "images/K7JK_261217N-a9ad611f.png",
       "alt": "I'll be waiting"
     },
@@ -1031,8 +1124,28 @@
       "alt": "IN SILENCE"
     },
     {
+      "src": "images/K7JK_261210A-4cfd61d7.png",
+      "alt": "ENCOUNTER"
+    },
+    {
+      "src": "images/K7JK_261008A-794c7e24.png",
+      "alt": "W"
+    },
+    {
+      "src": "images/K7JK_261022A1-06184ce3.png",
+      "alt": "DAYS"
+    },
+    {
+      "src": "images/K7JK_260806M-fce556b3.png",
+      "alt": "YES"
+    },
+    {
       "src": "images/K7JK_260820M.png",
       "alt": "STAY AWAY"
+    },
+    {
+      "src": "images/K7JK_261119A-007c7ae6.png",
+      "alt": "WAY"
     },
     {
       "src": "images/K7JK_261022A3.png",
