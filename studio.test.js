@@ -61,3 +61,23 @@ test('Studio saves only public content, preserves private history and rejects st
   const manifest = await read('/assets/prints/index.json');
   for (const entry of [first, second]) assert.deepEqual(manifest[entry.src], [720, 360]);
 });
+
+test('Windows launcher validates WebP and opens the browser only after the CMS is ready',async t=>{
+  const {checkPackages,start}=require('./studio-launch.cjs');
+  await checkPackages();
+  const opened=[];
+  const server=await start(0,url=>opened.push(url));
+  t.after(()=>server.close());
+  assert.deepEqual(opened,['http://127.0.0.1:'+server.address().port+'/admin/']);
+  await assert.rejects(start(server.address().port,url=>opened.push(url)),{code:'EADDRINUSE'});
+  assert.equal(opened.length,1);
+});
+
+test('Windows preflight signals missing dependencies without starting the server',t=>{
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'k7th launch '));
+  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+  for(const name of ['studio-launch.cjs','package.json','package-lock.json'])
+    fs.copyFileSync(path.join(__dirname,name),path.join(dir,name));
+  const result=require('node:child_process').spawnSync(process.execPath,['studio-launch.cjs','--check'],{cwd:dir});
+  assert.equal(result.status,10);
+});
